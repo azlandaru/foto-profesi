@@ -1,0 +1,7 @@
+{
+  "name": "ProForma AI - Profession Transformer",
+  "description": "Transform your photos into 20 different professions using Gemini 2.5 Flash Image technology. Upload a selfie and see yourself as an astronaut, doctor, cyberpunk hero, and more.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
